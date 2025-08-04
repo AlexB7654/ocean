@@ -1,0 +1,77 @@
+.table {
+     width: 600px;
+    background-color: black;
+    margin: auto;
+}
+.pik{
+    height: 600px;
+}
+.header{
+    height: 900px;
+    width: 100%;
+     background-image: url(img/images/4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.cats{
+    text-align: center;
+}
+.pik1{
+    background-image: url(img/images/1.png);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik2{
+      background-image: url(img/images/2.jpg);
+ background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik3{
+  background-image: url(img/images/3.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.td-text{
+    color: aliceblue;
+}
+.pik4{
+    background-image: url(img/images/4.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik5{
+    background-image: url(img/images/5.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik6{
+    background-image: url(img/images/6.jpeg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik7{
+    background-image: url(img/images/7.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik8{
+    background-image: url(img/images/8.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.pik9{
+    background-image: url(img/images/9.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
